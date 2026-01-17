@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual env
+venv/
+.env/
+
+# Model checkpoints and saved models
+checkpoints/
+saved_models/
+
+# Dataset
+data/
+dataset/
+
+# OS
+.DS_Store
